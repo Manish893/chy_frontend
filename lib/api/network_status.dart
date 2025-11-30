@@ -1,0 +1,1 @@
+enum NetworkStatus {loading,idle,success,error}
